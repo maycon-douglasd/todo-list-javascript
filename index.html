@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Roboto:wght@100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/variaveis.css">
+    <link rel="stylesheet" href="./src/css/estilos.css">
+
+    <title>To-do List</title>
+</head>
+
+<body>
+
+    <h1>To Do List</h1>
+
+    <div class="container">
+
+        <div class="content-add-item">
+
+            <input type="text" id="input-new-task" placeholder="Digite uma tarefa...">
+
+            <button id="btn-new-task" title="Clique aqui para adicionar uma nova tarefa">
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-plus-lg"
+                    viewBox="0 0 16 16">
+
+                    <path fill-rule="evenodd"
+                        d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                </svg>
+
+            </button>
+
+        </div>
+
+        <div class="content-lista">
+
+            <ol id="to-do-list"></ol>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="./src/js/principal.js">
+    </script>
+
+</body>
+
+</html>
