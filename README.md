@@ -1,5 +1,7 @@
 # 📝 To-Do List
 
+![Preview do projeto](./src/img/todo-list-preview.png)
+
 Aplicação de lista de tarefas desenvolvida com JavaScript puro.
 
 ## 🚀 Funcionalidades
@@ -20,6 +22,8 @@ Aplicação de lista de tarefas desenvolvida com JavaScript puro.
 ## 📂 Estrutura do projeto
 
 src/
+├── img/
+│   ├── todo-lis-preview.png
 ├── css/
 │   ├── estilos.css
 │   ├── reset.css
